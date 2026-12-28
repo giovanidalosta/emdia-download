@@ -1,6 +1,6 @@
 # Em Dia
 
-App para Android que lembra de tomar os remédios. Sem conta, sem internet, só em português do Brasil.
+App para Android que lembra de tomar os remédios. Sem conta, só em português do Brasil.
 Tudo fica guardado no próprio celular.
 
 ## Baixar
@@ -21,11 +21,15 @@ Precisa de Android 8 ou mais novo.
 
 ## Atualizar
 
-Quando sair uma versão nova, baixe o novo `EmDia.apk` aqui e instale por cima. Seus remédios e o
-histórico continuam como estão.
+Da versão 3.5 em diante, o app avisa quando sai uma versão nova: toque em **Atualizar** e confirme a
+instalação. Na primeira vez, o Android pede para permitir que o Em Dia instale apps.
+
+Nas versões anteriores, baixe o novo `EmDia.apk` aqui e instale por cima. Nos dois casos, seus remédios
+e o histórico continuam como estão.
 
 ## Privacidade
 
-- O app não pede conta e não usa internet.
+- O app não pede conta. A internet só é usada para procurar e baixar versão nova do próprio app; nenhum
+  dado seu é enviado.
 - Os remédios e o histórico ficam só no seu celular.
 - O **modo discreto** (ligado por padrão) esconde o nome do remédio nas notificações e no widget.
